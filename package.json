@@ -1,7 +1,7 @@
 {
   "name": "pspdfkit-web-example-webpack",
   "description": "Standalone and offline PDF viewer web application built with PSPDFKit for Web and Webpack",
-  "version": "2020.6.3",
+  "version": "2021.4.1",
   "main": "index.js",
   "keywords": [
     "wasm",
@@ -21,18 +21,18 @@
   "readme": "https://pspdfkit.com/guides/web",
   "dependencies": {
     "drag-drop": "^6.0.2",
-    "pspdfkit": "2020.6.4",
-    "serve": "^11.3.2"
+    "pspdfkit": "2021.4.1",
+    "serve": "^14.2.5"
   },
   "devDependencies": {
-    "copy-webpack-plugin": "^6.0.3",
+    "copy-webpack-plugin": "^13.0.1",
     "cross-env": "^7.0.2",
     "eslint": "^7.6.0",
     "html-webpack-plugin": "^4.3.0",
     "prettier": "^2.0.5",
-    "webpack": "^4.44.1",
-    "webpack-cli": "^3.3.12",
-    "webpack-dev-server": "^3.11.0"
+    "webpack": "^5.105.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.3"
   },
   "scripts": {
     "build": "cross-env NODE_ENV=production webpack --config config/webpack.js",
